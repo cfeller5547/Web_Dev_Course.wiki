@@ -1,1 +1,1 @@
-My project utilizes the MiniStore template from ThemeWagon, chosen for its responsive design and ease of integration. Additionally, I am using Bootstrap for its responsive approach which ensures my site works and looks well across all devices.
+My project utilizes the MiniStore template from [ThemeWagon](https://themewagon.com/themes/ministore/), chosen for its responsive design and ease of integration. Additionally, I am using Bootstrap for its responsive approach which ensures my site works and looks well across all devices.
