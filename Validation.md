@@ -1,1 +1,1 @@
-validation page placeholder
+![image](https://github.com/cfeller5547/Web_Dev_Course/assets/114957404/936cf112-9559-49ae-97a2-1fa5ad8cc0c5)
