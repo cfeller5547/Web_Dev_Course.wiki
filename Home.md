@@ -1,4 +1,3 @@
-## Home
 Welcome to the GitHub wiki for my web development project, an e-commerce website designed to showcase and sell tech products. This project was created as part of my coursework at CSU East Bay and is hosted at https://csweb01.csueastbay.edu/~ba2442/index.html.
 
 ### Project Overview
